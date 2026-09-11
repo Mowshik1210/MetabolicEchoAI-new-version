@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.metabolicecho.ai.app-merged_res-62:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.metabolicecho.ai.app-main-64:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.metabolicecho.ai.app-merged_res-62:/xml_data_extraction_rules.xml.flat",
+        "source": "com.metabolicecho.ai.app-main-64:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.metabolicecho.ai.app-merged_res-62:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.metabolicecho.ai.app-main-64:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.metabolicecho.ai.app-merged_res-62:/xml_backup_rules.xml.flat",
+        "source": "com.metabolicecho.ai.app-main-64:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.metabolicecho.ai.app-merged_res-62:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.metabolicecho.ai.app-main-64:/drawable/ic_launcher_foreground.xml"
+    }
+]
