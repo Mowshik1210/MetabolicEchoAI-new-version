@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Metabolic Echo AI">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1026"/><stop offset=".55" stop-color="#1B1446"/><stop offset="1" stop-color="#062F3A"/></linearGradient>
+<linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#A78BFA" stroke-width="2">
+<circle cx="1050" cy="95" r="30" opacity=".5"/><circle cx="1050" cy="95" r="55" opacity=".3"/><circle cx="1050" cy="95" r="80" opacity=".15"/>
+</g>
+<circle cx="1050" cy="95" r="9" fill="#FB7185"><animate attributeName="r" values="7;12;7" dur="1.4s" repeatCount="indefinite"/></circle>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="70" y="125" font-size="68" font-weight="800" fill="#FFFFFF">Metabolic Echo AI</text>
+<text x="72" y="175" font-size="25" fill="#C4B5FD">Biometric + Behavioural Fusion for Wellness Insights</text>
+<text x="72" y="325" font-size="19" letter-spacing="3" fill="#67E8F9">SENSE  •  FUSE  •  PERSONALISE  •  REFLECT</text>
+</g>
+<path id="p" d="M0 245H250L270 232L290 245H330L348 270L372 200L398 292L418 245H480Q505 215 530 245H700L720 232L740 245H780L798 270L822 200L848 292L868 245H930Q955 215 980 245H1200" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle r="7" fill="#FFFFFF"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+</svg>
